@@ -1,33 +1,36 @@
-# Cache do Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Operating system files
+.DS_Store
+Thumbs.db
 
-# Virtual environment
-venv/
-env/
-
-# Arquivos grandes
-*.csv
-*.png
-*.jpg
-*.jpeg
-*.pdf
-
-# Pastas de cursos
-udemy/
-beecrowd/
-
-# VSCode
+# VS Code
 .vscode/
-.idea/
-*.code-workspace
+
+# Node.js
+node_modules/
+package-lock.json
 
 # Logs
 *.log
 
-# Sistema
-.DS_Store
-Thumbs.db
+# Temporary files
+*.tmp
+*.temp
 
+# Cache and build folders
+.cache/
+dist/
+build/
+
+# Environment variables
+.env
+
+# Backup files
+*.bak
+*.swp
+
+# Deployment folders
+.netlify/
+.vercel/
+
+# Frontend dependencies
+vendor/
