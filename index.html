@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enf. Lara dos Anjos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+
+<body>
+    <header>
+        <figure>
+            <img src="animated_sem_fundo.png">
+            <figcaption> <mark>Lara dos Anjos</mark> </figcaption>
+        </figure>
+        <nav>
+            <a href="#start">Inicio</a>
+            <a href="#about">Sobre mim</a>
+            <a href="#services">Serviços</a>
+            <a href="#clients">Depoimentos</a>
+            <a href="#contacts">Contato</a>
+        </nav>
+
+        <div class="menu-toggle" onclick="toggleMenu()">
+            ☰
+        </div>
+        <a class="whatsapp" href="https://wa.me/5519998098164">Entrar em Contato</a>
+    </header>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar" id="sidebar">
+        <a href="#">Início</a>
+        <a href="#">Sobre</a>
+        <a href="#">Serviços</a>
+        <a href="#">Contato</a>
+    </div>
+
+    <main>
+        <section id="start" class="banner">
+            <img src="banner.png">
+        </section>
+
+        <section id="about" class="about">
+            <img src="animated_full.png">
+            <div>
+                <h2>Sobre mim</h2>
+                <br>
+                <ul>
+                    <li>
+                        Estagiária na FUMBEPE - Fundação Beneficente de Pedreira.
+                    </li>
+                    <li>
+                        Estudante de Enfermagem na Universidade de Jaguariúna - UniFAJ.
+                    </li>
+                    <li>
+                        Formada em Técnico de Enfermagem pelo CPS.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <h2>Serviços</h2>
+
+            <div class="outside">
+                <div class="inside">
+                    <img src="home.png" class="logo">
+                    <h3>Atendimento Domiciliar</h3>
+                    <p>Cuidados profissionais no conforto da sua casa, garantindo segurança, atenção e bem-estar para
+                        você e
+                        sua família.</p>
+                </div>
+
+                <div class="inside">
+                    <img src="pills.png" class="logo">
+                    <h3>Gerenciamento de Medicamentos</h3>
+                    <p>Organização e acompanhamento correto dos medicamentos, evitando erros e garantindo mais segurança
+                        no
+                        tratamento.</p>
+                </div>
+
+                <div class="inside">
+                    <img src="phone.png" class="logo">
+                    <h3>Telemedicina</h3>
+                    <p>Atendimento remoto, praticidade e orientação profissional, oferecendo suporte de saúde sem
+                        sair de
+                        casa.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="clients" class="clients">
+            <h2>Depoimentos</h2>
+            <div class="outside">
+                <div class="inside">
+                    <img src="caricatura1.jpg">
+                    <p>
+                        Fui muito bem atendida, com muita paciência e carinho. A enfermeira Lara é extremamente
+                        profissional
+                        e me deixou muito segura durante todo o atendimento.
+                    </p>
+                </div>
+
+                <div class="inside">
+                    <img src="caricatura2.jpg">
+                    <p>
+                        O acompanhamento foi excelente! A organização dos medicamentos fez toda a diferença no meu
+                        tratamento. Recomendo de olhos fechados.
+                    </p>
+                </div>
+
+                <div class="inside">
+                    <img src="caricatura3.JPG">
+                    <p>
+                        Precisei de atendimento em casa e fiquei impressionada com a dedicação e cuidado. Atendimento
+                        humanizado de verdade!
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contacts">
+            <section>
+                <span class="title">Contato</span>
+                <div class="item">
+                    <img src="call.png" alt="">
+                    <p>19 99809-8164</p>
+                </div>
+
+                <div class="item">
+                    <img src="email.png" alt="">
+                    <p>lara.dosanjosrodrigues@hotmail.com</p>
+                </div>
+            </section>
+
+            <section>
+                <span class="title">Social</span>
+                <div class="item">
+                    <img src="insta.png" alt="">
+                    <p>laraa_njos</p>
+                </div>
+                <div class="item">
+                    <img src="tiktok.png" alt="">
+                    <p>futura.enf.lara</p>
+                </div>
+            </section>
+
+            <section>
+                <span class="title">Endereço</span>
+
+                <div class="item">
+                    <img src="addres.png" alt="">
+                    <p>Rua Henriqueta Rondelo Canesso, 161 - Vila Canesso, Pedreira - SP, 13920-000</p>
+                </div>
+            </section>
+
+        </footer>
+        <section class="footer">
+            <p>DEVELOPED BY @HENRIQUE CUNHA</p>
+        </section>
+
+    </main>
+
+</body>
+
+</html>
+
+<script>
+    function toggleMenu() {
+        document.getElementById("sidebar").classList.toggle("active");
+    }
+
+    document.querySelectorAll(".sidebar a").forEach(link => {
+        link.addEventListener("click", () => {
+            document.getElementById("sidebar").classList.remove("active");
+        });
+    })
+</script>

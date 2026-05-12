@@ -1,0 +1,33 @@
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# Arquivos grandes
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Pastas de cursos
+udemy/
+beecrowd/
+
+# VSCode
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+

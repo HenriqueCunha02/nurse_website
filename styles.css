@@ -1,0 +1,375 @@
+@charset "UTF-8";
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    border-width: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(228, 228, 228);
+}
+
+header {
+    padding: 0.9375rem 1.875rem;
+    /* 15px 30px */
+    background: #163592;
+    box-shadow: 0 0 0.9375rem 0 rgba(0, 0, 0, 0.156);
+    /* 15px */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header figure {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    /* 20px */
+}
+
+header figure img {
+    height: 3.75rem;
+    /* 60px */
+    margin-top: -0.625rem;
+    /* -10px */
+    object-fit: cover;
+}
+
+header figure figcaption {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+
+header figure figcaption mark {
+    background-color: transparent;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: white;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 3.75rem;
+    /* 60px */
+}
+
+header nav a {
+    color: white;
+    font-weight: bold;
+    position: relative;
+    text-decoration: none;
+    font-size: 1.25rem;
+    /* 20px */
+}
+
+header nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.3125rem;
+    /* -5px */
+    width: 0%;
+    height: 0.1875rem;
+    /* 3px */
+    background: #891f2a;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.whatsapp {
+    font-size: 1.25rem;
+    /* 20px */
+    background: #891f2a;
+    color: white;
+    padding: 0.75rem 1.25rem;
+    /* 12px 20px */
+    border-radius: 0.75rem;
+    /* 12px */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section.banner {
+    overflow: hidden;
+}
+
+section.banner img {
+    width: 100%;
+    object-fit: cover;
+    margin-top: -3.125rem;
+    /* -50px */
+}
+
+section.about {
+    margin: 2.5rem 0;
+    /* 40px */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-margin-top: 9.375rem;
+    /* 150px */
+}
+
+section.about img {
+    height: auto;
+    width: 9%;
+    border-radius: 50%;
+    margin-right: 2.5rem;
+    /* 40px */
+}
+
+h2 {
+    color: #163592;
+}
+
+section.about div ul {
+    color: #424242;
+    margin: -0.3125rem 0 0 -0.9375rem;
+    /* -5px 0 0 -15px */
+    line-height: 1.375rem;
+    /* 22px */
+    font-weight: bold;
+}
+
+section.services h2 {
+    margin: 0.625rem 0;
+    /* 10px */
+    text-align: center;
+}
+
+section.services {
+    scroll-margin-top: 9.375rem;
+    /* 150px */
+}
+
+section.services div.outside {
+    margin-top: 1.5625rem;
+    /* 25px */
+    padding-bottom: 1.5625rem;
+    /* 25px */
+    display: flex;
+    gap: 5rem;
+    /* 80px */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    scroll-margin-bottom: 187.5rem;
+    /* 3000px */
+}
+
+section.services div div.inside {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 1.125rem;
+    /* 18px */
+    width: 25vh;
+    height: 25vh;
+    box-shadow: 0 0 0.9375rem 0 rgba(0, 0, 0, 0.156);
+    border-radius: 1.25rem;
+    /* 20px */
+}
+
+section.services div div.inside:hover {
+    transition: 0.3s;
+    transform: translateY(-0.5rem);
+    /* -8px */
+}
+
+section.services div div.inside img.logo {
+    height: 4.6875rem;
+    /* 75px */
+}
+
+section.services .outside .inside h3 {
+    font-size: 1.25rem;
+    /* 20px */
+    font-weight: bold;
+    color: #163592;
+    margin: 0.9375rem auto;
+    /* 15px */
+}
+
+section.services .outside .inside p {
+    font-weight: bold;
+    color: #424242;
+}
+
+section.clients {
+    text-align: center;
+    background-color: #163592;
+    margin-top: 2.5rem;
+    /* 40px */
+    scroll-margin-top: 12.5rem;
+    /* 200px */
+}
+
+section.clients h2 {
+    color: rgb(228, 228, 228);
+    padding: 1.875rem 0 3.75rem 0;
+    /* 30px 60px */
+}
+
+section.clients .outside {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 5rem;
+    /* 80px */
+    height: 15.625rem;
+    /* 250px */
+}
+
+section.clients div.outside div.inside {
+    background-color: rgb(228, 228, 228);
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 1.125rem;
+    /* 18px */
+    width: 25vh;
+    height: 18vh;
+    box-shadow: 0 0 0.9375rem 0 rgba(255, 255, 255, 0.219);
+    border-radius: 1.25rem;
+}
+
+section.clients .inside img {
+    height: 5rem;
+    /* 80px */
+    border-radius: 1.25rem;
+    margin-top: -5rem;
+    /* -80px */
+    margin-bottom: 1.125rem;
+    /* 18px */
+}
+
+section.clients .inside p {
+    font-weight: bold;
+    color: #424242;
+}
+
+footer {
+    background-color: #10005f;
+    display: flex;
+    flex: 1;
+    justify-content: space-around;
+    gap: 1.25rem;
+    /* 20px */
+    padding: 1.25rem;
+    /* 20px */
+}
+
+footer>section {
+    width: 18.75rem;
+    /* 300px */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+footer section span.title {
+    font-weight: bold;
+    font-size: 1.25rem;
+    /* 20px */
+    color: rgb(228, 228, 228);
+    margin-bottom: 0.625rem;
+    /* 10px */
+    text-align: left;
+}
+
+footer section .item {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    /* 10px */
+    text-align: left;
+}
+
+footer section p {
+    color: rgba(181, 181, 181, 0.849);
+    margin-bottom: 0.625rem;
+    /* 10px */
+}
+
+footer section img {
+    height: 1.5625rem;
+    /* 25px */
+}
+
+section.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 1.5625rem;
+    /* 25px */
+    background-color: #163592;
+    color: rgba(255, 255, 255, 0.219);
+    font-weight: bold;
+    font-size: 0.875rem;
+    /* 14px */
+}
+
+/* botão hamburguer */
+.menu-toggle {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: white;
+}
+
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    /* escondido */
+    width: 250px;
+    height: 100%;
+    background: #163592;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 20px;
+    transition: 0.3s;
+}
+
+/* quando abre */
+.sidebar.active {
+    right: 0;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+    nav.menu {
+        display: none;
+        /* esconde menu normal */
+    }
+
+    .menu-toggle {
+        display: block;
+        /* mostra hamburguer */
+    }
+
+}
